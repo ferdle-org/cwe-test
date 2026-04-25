@@ -1,5 +1,5 @@
 couchbase==2.5.11
-fastapi==0.54.1
+fastapi==0.109.1
 pydantic==1.4
 pytest==5.4.1
 pytest-bdd==3.2.1
