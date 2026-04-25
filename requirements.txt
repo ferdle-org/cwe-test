@@ -6,7 +6,7 @@ pytest-bdd==3.2.1
 pytest-cov==2.8.1
 pytest-env==0.6.2
 python-json-logger==0.1.11
-PyYAML==5.3.1
+PyYAML==5.4
 requests==2.23.0
 splunk-handler==2.2.0
 tqdm==4.48.2
